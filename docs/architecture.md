@@ -1,5 +1,20 @@
 [← Back to README](../README.md)
 
+## Overview
+
+[![CI](https://github.com/VMG-Emjan/langgraph-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/VMG-Emjan/langgraph-orchestrator/actions/workflows/ci.yml)
+
+A **formal, framework-based multi-agent orchestration** system built with
+**LangGraph**. It implements a classic **planner → tool → critic** loop as a
+compiled **`StateGraph`** with **conditional routing** (`add_conditional_edges`)
+and a **`MemorySaver`** checkpointer for state persistence. The planner and
+critic are real LLM agents (DeepSeek, OpenAI-compatible); the tool step is
+deterministic so runs are reproducible and CI needs no API key.
+
+This repo is a minimal, runnable reference for **LangGraph multi-agent
+orchestration** — the kind of formal orchestration framework (vs. ad-hoc glue)
+that production agent systems are built on.
+
 # Architecture
 
 ## Architecture

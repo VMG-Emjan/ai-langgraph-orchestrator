@@ -82,6 +82,10 @@ More in [running and testing](docs/running.md).
 
 <img src="docs/assets/readme/rag.svg" alt="POST /ask on the live endpoint: the answer cites rag-eval-lab, hybrid mode recall@5 of 1.000; the DeepSeek judge returns faithful true, relevance 1.0, score 1.0, approved after 1 retry." width="800" />
 
+<img src="docs/assets/readme/screen-live-docs.jpg" alt="The live demo's OpenAPI page with the /health, /ask, /eval, /trace and /orchestrate endpoints." width="800" />
+
+<sub>Real screen: the live demo's API page on the Cloudflare edge endpoint.</sub>
+
 ```bash
 curl https://langgraph-rag-proxy.auratum.workers.dev/ask \
   -H 'Content-Type: application/json' \
